@@ -2,6 +2,8 @@
 
 declare(strict_types=1);
 
+namespace DynamicMenu\Tests;
+
 use PHPUnit\Framework\TestCase;
 use DynamicMenu\Validators\MenuValidator;
 
