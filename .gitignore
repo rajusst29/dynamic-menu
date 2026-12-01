@@ -1,0 +1,28 @@
+# Composer
+/vendor/
+
+# Environment
+.env
+.env.*
+
+# Logs
+*.log
+
+# IDE
+.idea/
+.vscode/
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# PHPUnit
+.phpunit.result.cache
+
+# Coverage reports
+coverage/
+build/
+
+# Temporary files
+*.tmp
+*.cache

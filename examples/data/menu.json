@@ -1,0 +1,28 @@
+[
+    {
+        "title": "Home",
+        "url": "index.php"
+    },
+    {
+        "title": "About",
+        "url": "about.php"
+    },
+    {
+        "title": "Products",
+        "url": "#",
+        "children": [
+            {
+                "title": "Mobile",
+                "url": "mobile.php"
+            },
+            {
+                "title": "Laptop",
+                "url": "laptop.php"
+            }
+        ]
+    },
+    {
+        "title": "Contact Us",
+        "url": "contactus.php"
+    }
+]
