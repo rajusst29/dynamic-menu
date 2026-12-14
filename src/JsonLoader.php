@@ -2,7 +2,6 @@
 
 namespace DynamicMenu;
 
-//use DynamicMenu\Menu;
 use Exception;
 
 class JsonLoader

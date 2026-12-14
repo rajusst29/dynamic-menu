@@ -1,5 +1,5 @@
 <?php
-require_once __DIR__ . '/vendor/autoload.php';
+require_once '../vendor/autoload.php';
 
 use DynamicMenu\Menu;
 
@@ -19,10 +19,13 @@ echo Menu::fromArray($menu)->render();
 
     
 // '----- menu from config file -------';
-$file = __DIR__ . '/examples/data/menu.php';
+$file = __DIR__ . '/data/menu.php';
+if(is_file($file)){
 echo Menu::fromConfig($file)->render(); // need to return object not an array;
-
+}
 
 // '----- menu from json file -------';
-$file = __DIR__ . '/examples/data/menu.json';
-echo Menu::fromJson($file)->render();
+$file = __DIR__ . '/data/menu.json';
+if(is_file($file)){
+    echo Menu::fromJson($file)->render();
+}
